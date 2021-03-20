@@ -1,7 +1,7 @@
 # DIB - Deep Integrated Blocker
 ## How does he works?
 The DIB (Deep Integrated Blocker) is located in the Main.js, that's the main file of a Electron application.<br>In this file, the main window is created and all event listeners are set. Where would the best place for such<br>a blocker else than in this file?<br>
-Code example:
+Code snipped:
 ```js
 app.on('ready', () => {
     createWindow()
